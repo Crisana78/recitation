@@ -1,0 +1,163 @@
+{
+ "version": "18",
+ "heavyVersion": "1",
+ "engine": "whisper",
+ "modelId": "whisper-base",
+ "model": "Whisper base (multilingue, q8)",
+ "files": [
+  {
+   "path": "icons/icon-180.png",
+   "size": 14476,
+   "heavy": false
+  },
+  {
+   "path": "icons/icon-192.png",
+   "size": 17469,
+   "heavy": false
+  },
+  {
+   "path": "icons/icon-512.png",
+   "size": 46575,
+   "heavy": false
+  },
+  {
+   "path": "index.html",
+   "size": 961,
+   "heavy": false
+  },
+  {
+   "path": "js/analysis.js",
+   "size": 5252,
+   "heavy": false
+  },
+  {
+   "path": "js/app.js",
+   "size": 48436,
+   "heavy": false
+  },
+  {
+   "path": "js/recorder.js",
+   "size": 4636,
+   "heavy": false
+  },
+  {
+   "path": "js/scoring.js",
+   "size": 13867,
+   "heavy": false
+  },
+  {
+   "path": "js/speech.js",
+   "size": 4904,
+   "heavy": false
+  },
+  {
+   "path": "js/store.js",
+   "size": 3240,
+   "heavy": false
+  },
+  {
+   "path": "manifest.webmanifest",
+   "size": 612,
+   "heavy": false
+  },
+  {
+   "path": "style.css",
+   "size": 16339,
+   "heavy": false
+  },
+  {
+   "path": "worker.js",
+   "size": 771326,
+   "heavy": false
+  },
+  {
+   "path": "models/Xenova/whisper-base/added_tokens.json",
+   "size": 2082,
+   "heavy": true
+  },
+  {
+   "path": "models/Xenova/whisper-base/config.json",
+   "size": 2248,
+   "heavy": true
+  },
+  {
+   "path": "models/Xenova/whisper-base/generation_config.json",
+   "size": 3776,
+   "heavy": true
+  },
+  {
+   "path": "models/Xenova/whisper-base/merges.txt",
+   "size": 493869,
+   "heavy": true
+  },
+  {
+   "path": "models/Xenova/whisper-base/normalizer.json",
+   "size": 52666,
+   "heavy": true
+  },
+  {
+   "path": "models/Xenova/whisper-base/onnx/decoder_model_merged_quantized.onnx",
+   "size": 53707539,
+   "heavy": true,
+   "parts": [
+    "models/Xenova/whisper-base/onnx/decoder_model_merged_quantized.onnx.part1",
+    "models/Xenova/whisper-base/onnx/decoder_model_merged_quantized.onnx.part2",
+    "models/Xenova/whisper-base/onnx/decoder_model_merged_quantized.onnx.part3"
+   ]
+  },
+  {
+   "path": "models/Xenova/whisper-base/onnx/encoder_model_quantized.onnx",
+   "size": 23200850,
+   "heavy": true,
+   "parts": [
+    "models/Xenova/whisper-base/onnx/encoder_model_quantized.onnx.part1",
+    "models/Xenova/whisper-base/onnx/encoder_model_quantized.onnx.part2"
+   ]
+  },
+  {
+   "path": "models/Xenova/whisper-base/preprocessor_config.json",
+   "size": 339,
+   "heavy": true
+  },
+  {
+   "path": "models/Xenova/whisper-base/quant_config.json",
+   "size": 2840,
+   "heavy": true
+  },
+  {
+   "path": "models/Xenova/whisper-base/quantize_config.json",
+   "size": 2840,
+   "heavy": true
+  },
+  {
+   "path": "models/Xenova/whisper-base/special_tokens_map.json",
+   "size": 2194,
+   "heavy": true
+  },
+  {
+   "path": "models/Xenova/whisper-base/tokenizer.json",
+   "size": 2480466,
+   "heavy": true
+  },
+  {
+   "path": "models/Xenova/whisper-base/tokenizer_config.json",
+   "size": 282683,
+   "heavy": true
+  },
+  {
+   "path": "models/Xenova/whisper-base/vocab.json",
+   "size": 1036584,
+   "heavy": true
+  },
+  {
+   "path": "vendor/ort-wasm-simd.wasm",
+   "size": 10014674,
+   "heavy": true
+  },
+  {
+   "path": "vendor/ort-wasm.wasm",
+   "size": 9223228,
+   "heavy": true
+  }
+ ]
+}

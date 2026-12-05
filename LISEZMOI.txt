@@ -1,0 +1,106 @@
+=====================================================================
+  JE RÉCITE !  -  l'application de récitation de poésies pour iPad
+=====================================================================
+
+CE QUE FAIT L'APPLICATION
+  1. L'enfant choisit son profil (14 profils) puis sa poésie.
+  2. Décompte 3-2-1, puis l'iPad l'écoute. Le texte n'est PAS affiché.
+  3. L'enfant touche STOP.
+  4. L'application compare ce qu'elle a entendu au texte de la poésie
+     (accents, ponctuation et majuscules sont ignorés) et affiche :
+       - la note sur 20 et « Bravo ! » (dès 19/20) ou « À recommencer »
+       - le titre dit ou oublié
+       - le vers où la récitation s'arrête, et le début de la suite
+       - les vers sautés et les mots oubliés
+       - les hésitations (pause de 2 s ou plus, « euh », mot répété)
+       - le texte avec les mots oubliés en rouge (bouton « Voir le texte »)
+
+  Tout fonctionne SANS INTERNET, uniquement sur l'iPad. Aucun
+  enregistrement n'est conservé : la voix est analysée puis oubliée.
+
+BARÈME (modifiable dans Espace enseignant > Réglages)
+  - Note = 20 x (mots retrouvés / mots du texte).
+  - Avec au moins une hésitation, la note ne dépasse pas 16/20.
+  - Titre oublié : -1 point. Vers sauté au milieu : -1 point par vers.
+  - « Bravo » à partir de 19/20 (note arrondie au demi-point).
+
+---------------------------------------------------------------------
+ÉTAPE 1 - METTRE L'APPLICATION EN LIGNE (une seule fois, ~5 minutes)
+---------------------------------------------------------------------
+Une application iPad installable doit être servie par une adresse web
+sécurisée (https). Elle ne s'ouvre pas depuis un simple fichier.
+Le plus simple, gratuit :
+
+  1. Décompresse le zip : tu obtiens le dossier « je-recite ».
+  2. Sur un ordinateur, va sur  https://app.netlify.com/drop
+     (crée un compte gratuit si demandé).
+  3. Glisse le DOSSIER « je-recite » dans la zone de dépôt.
+     (Le dossier fait environ 92 Mo : patiente pendant l'envoi.)
+  4. Netlify te donne une adresse du type https://xxxx.netlify.app
+     Note-la. (Tu peux la renommer dans Site settings.)
+
+  Cette adresse ne contient AUCUNE donnée d'élève : les prénoms, les
+  poésies ajoutées et les notes restent sur l'iPad. Les poésies fournies
+  en exemple sont libres de droits.
+
+  Autres hébergements possibles : GitHub Pages, ou tout hébergeur
+  statique en https.
+
+---------------------------------------------------------------------
+ÉTAPE 2 - INSTALLER SUR L'IPAD (avec le Wi-Fi, une seule fois)
+---------------------------------------------------------------------
+  1. Dans SAFARI, ouvre l'adresse de l'étape 1.
+  2. Touche le bouton Partager (carré avec une flèche vers le haut),
+     puis « Sur l'écran d'accueil », puis « Ajouter ».
+  3. Ferme Safari et ouvre « Je récite » DEPUIS SON ICÔNE.
+     Au premier lancement, l'application se prépare (92 Mo, ~1 minute) :
+     c'est le modèle de reconnaissance vocale qui est copié sur l'iPad.
+  4. Vérifie : active le mode avion et ouvre l'application. Elle doit
+     fonctionner normalement. (Espace enseignant > Réglages > Vérifier
+     doit afficher « Tout est installé ».)
+
+  IMPORTANT : l'application de l'écran d'accueil et Safari ont chacun
+  leur propre mémoire. Utilise toujours l'icône de l'écran d'accueil.
+  Au premier essai, autorise le micro (« Autoriser »). iPadOS peut le
+  redemander à certaines ouvertures : c'est normal.
+
+---------------------------------------------------------------------
+ESPACE ENSEIGNANT
+---------------------------------------------------------------------
+  Bouton « Espace enseignant » en bas de l'écran « Qui es-tu ? ».
+  Il faut résoudre un petit calcul (les élèves ne peuvent pas entrer).
+
+  POÉSIES
+   - Ajouter / coller un texte. FORMAT :
+         Titre de la poésie            <- 1re ligne = le titre
+         Auteur : Nom                  <- facultatif
+                                       <- ligne vide = nouvelle strophe
+         Premier vers
+         Deuxième vers
+   - Plusieurs poésies d'un coup : sépare-les par une ligne  ====
+   - Importer des fichiers .txt (un fichier = une poésie, même format).
+   - Depuis Word : ouvre le document, copie le texte et colle-le dans
+     la zone de texte (le plus rapide).
+  ÉLÈVES  : colle ta liste de prénoms (un par ligne) pour les 14 profils.
+  RÉSULTATS : meilleure note de chaque élève pour chaque poésie, et
+              export CSV (s'ouvre dans Excel / Numbers) via le partage.
+  RÉGLAGES : seuil de pause, plafond avec hésitation, seuil du bravo...
+
+  À SAVOIR : les résultats sont enregistrés sur l'iPad seulement.
+  Exporte le CSV de temps en temps (sauvegarde). Ne supprime pas les
+  « données de site » de Safari / de l'app, sinon tout est effacé.
+
+---------------------------------------------------------------------
+LIMITES À CONNAÎTRE (honnêteté)
+---------------------------------------------------------------------
+  - La reconnaissance vocale n'est pas parfaite, surtout avec des voix
+    d'enfants, une classe bruyante ou une diction très rapide. Elle a été
+    testée ici avec des voix de synthèse, pas avec de vrais élèves.
+    Fais 2 ou 3 essais avec des enfants dans le calme avant de t'y fier,
+    et considère la note comme un appui, pas comme une vérité absolue.
+  - Conseils : iPad posé devant l'enfant, pièce calme, enfant qui parle
+    clairement à voix normale.
+  - Une pause est mesurée à l'oreille de la machine (silence de plus de
+    2 secondes entre deux mots). Une respiration longue peut compter.
+  - L'analyse prend quelques secondes après STOP (environ 10 secondes
+    pour une récitation d'une minute).

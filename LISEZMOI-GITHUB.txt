@@ -1,0 +1,1 @@
+Envoyer sur GitHub : dézipper, ouvrir le dossier je-recite, tout sélectionner (index.html, js, models...), glisser dans "Upload files". Aucun fichier ne dépasse 20 Mo.
